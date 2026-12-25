@@ -5,6 +5,7 @@ import Day from './components/Day'
 import Week from './components/Week'
 import Month from './components/Month'
 import Year from './components/Year'
+import Schedule from './components/Schedule'
 
 const App = () => {
   let [toggle, setToggle] = useState(true);
@@ -12,10 +13,11 @@ const App = () => {
     <div className='bg-black text-white h-screen w-full '>
       <Nav />
       <div className='flex'>
-        <Day />
+        <Schedule />
+        {/* <Day />
         <Week />
-        < Month />
-        < Year />
+        <Month />
+        <Year /> */}
       </div>
       
     </div>
