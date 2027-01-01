@@ -14,9 +14,9 @@ const AddFood = () => {
       });
 
   const onSubmit = (data) => {
-  // console.log(data);
-  // setProducts(products, data)
-  setProducts((prev) => [...prev, data])
+  console.log(data);
+  setProducts([...products, data])
+  // setProducts((prev) => [...prev, data])
   
   // reset();
   setToggle(false);

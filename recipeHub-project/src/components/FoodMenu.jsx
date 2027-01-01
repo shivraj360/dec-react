@@ -4,8 +4,11 @@ import { MyShop } from '../context/MyShop'
 
 
 
+
 const FoodMenu = () => {
     let {setToggle, products, setProducts} = useContext(MyShop);
+    let [search, setSearch] = useState("");
+    console.log(search);
     let handleDelete = (id) => {
   setProducts((prev) => prev.filter((item) => item.id !== id));
 }
@@ -32,6 +35,10 @@ const FoodMenu = () => {
       {/* Search & Filter */}
       <div className="flex gap-4 mb-8">
         <input
+          onChange={(e)=>{
+            setSearch(e.target.value);
+          }}
+          value={search}
           type="text"
           placeholder="Search food..."
           className="flex-1 bg-gray-900 border border-gray-800 rounded-lg px-4 py-3 outline-none"
